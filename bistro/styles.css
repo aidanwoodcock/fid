@@ -1,0 +1,138 @@
+/* Black Goose Bistro Stylesheet */
+
+body {
+    margin: 0 10%;
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: #faf2e4;
+    background-color: #3b3028;
+}
+
+header {
+    background-color: #faf2e4;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #c99a78;
+    border-radius: 8px;
+}
+
+header svg {
+    width: 180px;
+    height: 180px;
+}
+
+h1 {
+    color: #9b3d24;
+    font-family: "Julius Sans One", sans-serif;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #d1633c;
+    font-family: "Julius Sans One", sans-serif;
+    font-size: 1.4rem;
+    text-align: center;
+    margin-top: 30px;
+}
+
+nav {
+    background-color: #faf2e4;
+    padding: 12px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #9b3d24;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d1633c;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 25px;
+    padding: 10px 20px;
+}
+
+section p {
+    text-align: center;
+}
+
+em {
+    color: #f0b58c;
+}
+
+.order {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.order img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    border-top: 1px solid #c99a78;
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+footer ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+footer li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+footer img {
+    width: 40px;
+    height: 40px;
+}
+
+@media screen and (max-width: 700px) {
+    body {
+        margin: 0 5%;
+        font-size: 1rem;
+    }
+
+    nav li {
+        margin: 5px 8px;
+    }
+
+    header svg {
+        width: 140px;
+        height: 140px;
+    }
+}
